@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Tiffany | DevOps & Software Developer</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="shortcut icon" href="harry-clipart.png" type="image/x-icon">
+</head>
+
+<body class="bg-base-100 text-base-content">
+    <div class="drawer drawer-end">
+        <input id="my-drawer" type="checkbox" class="drawer-toggle" />
+        <div class="drawer-content flex flex-col">
+            <nav class="fixed top-0 w-full z-40 px-6 py-4 flex justify-between items-center glass-nav navbar-fixed">
+                <a href="index.html" class="text-xl font-bold tracking-tighter">HARRY TIFFANY</a>
+                <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+                    <a href="index.html" class="text-primary">CV</a>
+                    <a href="modules.html" class="hover:text-primary transition-colors">Modules</a>
+                    <a href="journal.html" class="hover:text-primary transition-colors">Journal</a>
+                </div>
+                <label for="my-drawer" class="btn btn-ghost lg:hidden drawer-button">
+                    <i class="bi bi-list text-2xl"></i>
+                </label>
+            </nav>
+        </div>
+        <div class="drawer-side z-50">
+            <label for="my-drawer" aria-label="close sidebar" class="drawer-overlay"></label>
+            <ul class="menu p-4 w-80 min-h-full bg-base-100 text-base-content flex flex-col items-end gap-4">
+                <div class="w-full px-4 py-6 text-xl font-bold text-primary text-right">HARRY TIFFANY</div>
+                <li class="w-full"><a href="index.html" class="block text-lg text-right w-full">CV</a></li>
+                <li class="w-full"><a href="modules.html" class="block text-lg text-right w-full">Modules</a></li>
+                <li class="w-full"><a href="journal.html" class="block text-lg text-right w-full">Journal</a></li>
+                <div class="divider w-full"></div>
+                <a href="CV.pdf" target="_blank" class="btn btn-outline w-full">
+                    <i class="bi bi-download"></i> Download CV
+                </a>
+                <div class="flex justify-around w-full px-4 mt-auto pb-10">
+                    <a href="https://github.com/programatif" class="text-2xl"><i class="bi bi-github"></i></a>
+                    <a href="mailto:harrygtiffany@gmail.com" class="text-2xl"><i class="bi bi-envelope"></i></a>
+                </div>
+            </ul>
+        </div>
+    </div>
+
+    <header class="relative overflow-hidden pt-35 pb-20 px-6 animate-me">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7">
+                    <h1 class="text-6xl md:text-7xl font-extrabold mb-5 text-primary">Harry Tiffany</h1>
+                    <p class="text-2xl md:text-3xl text-secondary font-light mb-8">DevOps Engineer & Software Developer
+                    </p>
+                    <p class="text-lg text-base-content/70 max-w-xl leading-relaxed mb-8">
+                        DevOps Engineer and Software Developer with extensive experience in full-stack development and
+                        infrastructure architecture. Proven history of significantly reducing overhead and transitioning
+                        legacy environments to efficient, self-hosted and secure alternatives. Expert in rapid
+                        prototyping,
+                        Docker-based applications, and building custom internal tools that automate workflows and
+                        increase productivity.
+                    </p>
+                    <div class="flex-wrap gap-4 hidden md:flex">
+                        <a href="https://github.com/programatif" target="_blank"
+                            class="btn btn-primary btn-lg px-8 shadow-lg shadow-primary/20">
+                            <i class="bi bi-github"></i> GitHub
+                        </a>
+                        <a href="mailto:harrygtiffany@gmail.com" class="btn btn-secondary btn-lg px-8">
+                            <i class="bi bi-envelope"></i> Contact Me
+                        </a>
+                        <a href="CV.pdf" target="_blank" class="btn btn-accent btn-lg px-8">
+                            <i class="bi bi-download"></i> Download CV
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:flex md:col-span-5 flex-col gap-4 align-center text-center">
+                    <figure>
+                        <img src="harry-clipart.png" alt="Harry Tiffany">
+                    </figure>
+                    <figcaption><a href="https://www.vecteezy.com/png/23485804-web-developer-png-graphic-clipart-design" target="_blank">Web Developer PNGs by
+                            <span class="text-blue-400">Vecteezy</span></a></figcaption>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="pt-20 pb-20 px-6 max-w-5xl mx-auto">
+        <section class="gap-8 mb-20">
+            <div class="animate-me">
+                <h2 class="text-4xl mb-4">Who Am I?</h2>
+                <p class="leading-relaxed">
+                    Hi there! I'm Harry Tiffany, a Computer Science student at University Centre
+                    Somerset.
+                    <br><br>
+                    While working on my course, I also lead software development and DevOps operations for a small team,
+                    which
+                    handles the full software development lifecycle and company-wide infrastructure management. My
+                    current focus lies
+                    within web application development, DevOps, and AI/ML - specifically in deploying and managing local
+                    large language models (LLMs). I enjoy the challenge of building scalable systems, from managing
+                    Linux-based server
+                    environments to designing data-driven web applications (<a class="innerLink"
+                        href="#technical-skills"><b style="text-decoration: underline; cursor:pointer;">see my technical
+                            stack here</b></a>).
+                    <br><br>
+                    When I'm not optimizing workflows or writing code, I spend my time volunteering at Wellsprings
+                    Community Church or chasing up at 5,000 feet while training for my private pilot's license.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section class="mb-20" id="technical-skills">
+            <h2 class="text-4xl mb-10 animate-me">Technical Skills</h2>
+            <div class="overflow-x-auto animate-me">
+                <table class="table table-zebra w-full">
+                    <thead>
+                        <tr>
+                            <th class="text-xl font-bold text-base-content">Category</th>
+                            <th class="text-xl font-bold text-base-content">Skills & Technologies</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-lg">Languages</td>
+                            <td class="text-base-content/80">Python (AI/ML, Data Handling and Analysis, Flask, FastAPI),
+                                JavaScript, HTML/CSS, C#, Lua, SQL, PHP</td>
+                        </tr>
+                        <tr>
+                            <td class="text-lg">DevOps & Infrastructure</td>
+                            <td class="text-base-content/80">Linux (Ubuntu/Debian), Docker, Proxmox, VPS Management
+                                (Hetzner), Networking (VPN, DNS, Infrastructure setup), Server Procurement and
+                                Maintenance</td>
+                        </tr>
+                        <tr>
+                            <td class="text-lg">Web & Databases</td>
+                            <td class="text-base-content/80">Tailwind CSS, Bootstrap, PostgreSQL, MySQL SQLite, Redis,
+                                WordPress
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-lg">Tools & Methodologies</td>
+                            <td class="text-base-content/80">Rapid Prototyping, Agile Adaptability, Project Management,
+                                Technical Documentation, Hardware Deployment</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Experience -->
+        <section class="mb-20">
+            <h2 class="text-4xl mb-10 animate-me">Professional Experience
+            </h2>
+            <div class="animate-me">
+                <div class="space-y-4">
+                    <div class="flex flex-wrap justify-between items-baseline gap-2">
+                        <h3 class="text-3xl font-semibold">Bristol Website Design</h3>
+                        <span class="badge badge-primary">2023 - Present</span>
+                    </div>
+                    <p class="text-xl text-secondary">Software Developer and DevOps Engineer</p>
+
+                    <div class="pl-6">
+                        <ul class="list-disc list-inside space-y-3 text-base-content/80 mt-4">
+                            <li>Migrated from third-party hosting to a custom self-hosted platform, reducing annual
+                                expenses
+                                while improving uptime, security, and performance.</li>
+                            <li>Created a scalable server environments using Proxmox and Docker for high-efficiency
+                                scaling.
+                            </li>
+                            <li>Developed a proprietary “Magic Login” SSO WordPress plugin for secure, password-less
+                                staff
+                                access.</li>
+                            <li>Built a custom CRM and ticketing dashboard to oversee client info and internal tools.
+                            </li>
+                            <li>Designed and deployed a local storage system to replace cloud services, increasing data
+                                sovereignty and reducing costs.</li>
+                            <li>Manage the software department and a small team, overseeing projects, hardware
+                                procurement,
+                                and technical documentation.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-20">
+            <h2 class="text-4xl mb-10 animate-me">Education</h2>
+            <div class="space-y-8 animate-me">
+                <div class="border-b border-base-content/10 pb-4">
+                    <div class="flex flex-wrap justify-between items-baseline gap-2">
+                        <h3 class="text-2xl font-bold">BSc Computer Science</h3>
+                        <span class="badge badge-primary">2025 - Expected 2028</span>
+                    </div>
+                    <p class="text-secondary text-lg">University Centre Somerset</p>
+                    <p class="text-sm opacity-70">Currently completing year one of three</p>
+                </div>
+                <div class="border-b border-base-content/10 pb-4">
+                    <div class="flex flex-wrap justify-between items-baseline gap-2">
+                        <h3 class="text-2xl font-bold">T-Level: Digital Software Design</h3>
+                        <span class="badge badge-primary">2023 - 2025</span>
+                    </div>
+                    <p class="text-secondary text-lg">Bridgwater and Taunton College</p>
+                    <p class="text-sm opacity-70">Final Grade: Distinction</p>
+                </div>
+                <div class="border-b border-base-content/10 pb-4">
+                    <div class="flex flex-wrap justify-between items-baseline gap-2">
+                        <h3 class="text-2xl font-bold">The Taunton Academy</h3>
+                        <span class="badge badge-primary">2018 - 2023</span>
+                    </div>
+                    <p class="text-secondary text-lg">GCSEs</p>
+                    <p class="text-sm opacity-70">8 GCSEs (Grades 5 - 8) • Prefect</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Volunteering -->
+        <section class="mb-20">
+            <h2 class="text-4xl mb-10 animate-me">Volunteering</h2>
+            <div class="animate-me">
+                <div class="mb-5">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-2xl font-bold">TGI Youth Group - Wellsprings Community Church</h3>
+                        <span class="badge badge-primary">Weekly</span>
+                    </div>
+                    <p class="text-secondary text-lg font-medium">Leader</p>
+                    <p class="mt-2 opacity-80 text-lg">Help at a youth group for children aged school years 6 - 9 each
+                        week.</p>
+
+                    <div class="pl-6">
+                        <ul class="list-disc list-inside space-y-3 text-base-content/80 mt-4">
+                            <li>Created a central system which handles child sign-ups, weekly registration, POS system
+                                for food orders, kitchen management display and screen to give live updates on food
+                                orders and events using Python Flask and SQLite.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="divider animate-me"></div>
+
+            <div class="animate-me">
+                <div class="mb-5">
+                    <div class="flex justify-between items-baseline">
+                        <h3 class="text-2xl font-bold">Christmas Day Dinner - Wellsprings Community Church</h3>
+                        <span class="badge badge-primary">Annually</span>
+                    </div>
+                    <p class="text-secondary text-lg font-medium">Support, Server, Driver and Planning</p>
+                    <p class="mt-2 opacity-80 text-lg">Aid in providing meals to 150+ individuals and families that
+                        would struggle over the holiday period.</p>
+
+                    <div class="pl-6">
+                        <ul class="list-disc list-inside space-y-3 text-base-content/80 mt-4">
+                            <li>Created a delivery system to automatically create routes for volunteer drivers to
+                                facilitate even distribution of meal delivery workloads and keeping track of completed
+                                deliveries, using Python Flask and SQLite.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="fab">
+        <div tabindex="0" role="button" class="btn btn-lg btn-circle btn-primary"><i class="bi bi-sun-fill"></i></div>
+        <div class="fab-close">
+            <span class="btn btn-circle btn-lg btn-error">X</span>
+        </div>
+        <div class="tooltip tooltip-left" data-tip="System">
+            <button onclick="setTheme('system')" class="btn btn-lg btn-circle"><i class="bi bi-pc-display"></i></button>
+        </div>
+        <div class="tooltip tooltip-left" data-tip="Dark Mode">
+            <button onclick="setTheme('business')" class="btn btn-lg btn-circle"><i class="bi bi-moon"></i></button>
+        </div>
+        <div class="tooltip tooltip-left" data-tip="Light Mode">
+            <button onclick="setTheme('corporate')" class="btn btn-lg btn-circle"><i class="bi bi-sun"></i></button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

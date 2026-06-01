@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harry Tiffany | Module Progression</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5/themes.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <link rel="shortcut icon" href="harry-clipart.png" type="image/x-icon">
+</head>
+
+<body class="bg-base-100 text-base-content">
+    <div class="drawer drawer-end">
+        <input id="my-drawer" type="checkbox" class="drawer-toggle" />
+        <div class="drawer-content flex flex-col">
+            <nav class="fixed top-0 w-full z-40 px-6 py-4 flex justify-between items-center glass-nav navbar-fixed">
+                <a href="index.html" class="text-xl font-bold tracking-tighter">HARRY TIFFANY</a>
+                <div class="hidden md:flex gap-8 text-sm font-medium uppercase tracking-widest">
+                    <a href="index.html" class="hover:text-primary transition-colors">CV</a>
+                    <a href="modules.html" class="text-primary">Modules</a>
+                    <a href="journal.html" class="hover:text-primary transition-colors">Journal</a>
+                </div>
+                <label for="my-drawer" class="btn btn-ghost lg:hidden drawer-button"><i
+                        class="bi bi-list text-2xl"></i></label>
+            </nav>
+        </div>
+
+        <div class="drawer-side z-50">
+            <label for="my-drawer" aria-label="close sidebar" class="drawer-overlay"></label>
+            <ul class="menu p-4 w-80 min-h-full bg-base-100 text-base-content flex flex-col items-end gap-4">
+                <div class="w-full px-4 py-6 text-xl font-bold text-primary text-right">HARRY TIFFANY</div>
+                <li class="w-full"><a href="index.html" class="block text-lg text-right w-full">CV</a></li>
+                <li class="w-full"><a href="modules.html" class="block text-lg text-right w-full">Modules</a></li>
+                <li class="w-full"><a href="journal.html" class="block text-lg text-right w-full">Journal</a></li>
+                <div class="divider w-full"></div>
+                <a href="CV.pdf" target="_blank" class="btn btn-outline w-full"><i class="bi bi-download"></i> Download CV</a>
+                <div class="flex justify-around w-full px-4 mt-auto pb-10">
+                    <a href="https://github.com/programatif" class="text-2xl"><i class="bi bi-github"></i></a>
+                    <a href="mailto:harrygtiffany@gmail.com" class="text-2xl"><i class="bi bi-envelope"></i></a>
+                </div>
+            </ul>
+        </div>
+    </div>
+
+    <main class="pt-32 pb-20 px-6 max-w-5xl mx-auto">
+        <header class="mb-16 text-center md:text-left">
+            <h1 class="text-5xl font-bold mb-4 animate-me">Module Progression</h1>
+            <p class="text-xl text-base-content/70 max-w-2xl animate-me">A reflection of each module, written at the end
+                of the year. Also, a portfolio of completed projects attached to each module page where possible.</p>
+        </header>
+
+        <nav class="flex flex-wrap justify-center md:justify-start gap-3 mb-16 animate-me">
+            <button onclick="showModule('mod-scdv41')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv41">SCDV41</button>
+            <button onclick="showModule('mod-scdv42')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv42">SCDV42</button>
+            <button onclick="showModule('mod-scdv43')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv43">SCDV43</button>
+            <button onclick="showModule('mod-scdv44')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv44">SCDV44</button>
+            <button onclick="showModule('mod-scdv45')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv45">SCDV45</button>
+            <button onclick="showModule('mod-scdv46')" class="btn btn-sm md:btn-md module-nav-btn"
+                data-target="mod-scdv46">SCDV46</button>
+        </nav>
+
+        <div id="module-container">
+
+            <!-- Programming -->
+            <section id="mod-scdv41" class="module-page animate-me-nd">
+                <div class="content-container">
+
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV41 | Programming and Software Fundamentals</h2>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="grid md:grid-cols-3 gap-12 mb-16">
+                        <div class="md:col-span-1">
+                            <h3 class="text-2xl font-bold flex items-center gap-2">
+                                Reflection
+                            </h3>
+                        </div>
+                        <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                            <p class="mb-4">
+                                This module started with the basics of programming logic and programatic thinking, such
+                                as
+                                data types, logic gates and loops. Then quite early on we moved to practical learning of
+                                C#.
+                                <br><br>
+                                This allowed me to expand my knowledge of Object-Oriented Programming (OOP), since the
+                                bulk of my previous work has been using procedural programming. Additionally, C# has
+                                been a new language for me and I have enjoyed expanding my knowledge and finding the
+                                differences and similarities between the C# and more familiar languages.
+                                <br><br>
+                                I have successfully implmented complex concepts such as inheritance, polymorphism, and
+                                encapsulation using C#.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                            Work Samples
+                        </h3>
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                                <div class="card-body">
+                                    <h4 class="card-title text-xl">Mitch's Motors</h4>
+                                    <p class="opacity-70">A full C# console application, using classes and
+                                        object-oriented programming practices to create a test drive booking system.</p>
+                                    <div class="card-actions justify-end mt-4">
+                                        <a href="https://github.com/programatif/Mitchs-Motors" target="_blank"
+                                            class="btn btn-primary btn-sm">View Repository</a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                                <div class="card-body">
+                                    <h4 class="card-title text-xl">Programming Portfolio</h4>
+                                    <p class="opacity-70">A procedural programming style script which
+                                        demonstraits different programming challenges with both manual solutions, and
+                                        using pre-built libraries to achieve the same outcome.
+                                    </p>
+                                    <div class="card-actions justify-end mt-4">
+                                        <a href="https://github.com/programatif/C-Programming-Portfolio---Y1"
+                                            target="_blank" class="btn btn-primary btn-sm">View Repository</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Web -->
+            <section id="mod-scdv42" class="module-page animate-me-nd">
+                <div class="content-container">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV42 | Web Application Development</h2>
+                        </div>
+                    </div>
+
+                    <div class="divider"></div>
+
+                    <div class="grid md:grid-cols-3 gap-12 mb-16">
+                        <div class="md:col-span-1">
+                            <h3 class="text-2xl font-bold flex items-center gap-2">
+                                Reflection
+                            </h3>
+
+                        </div>
+                        <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                            <p>In this module, we covered the basics of HTML, CSS and JavaScript to be able to handle
+                                front-end website development. We also went over design tools such as Figma to create
+                                wireframe and UI designs.
+                                <br><br>
+                                Coming into this university course from my T-Level and industry experience, I already
+                                have a lot of
+                                knowledge in front-end, however, this gave me an opportunity to recap the basics and
+                                take time to improve my skills in frameworks such as Tailwind CSS.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                            Work Samples
+                        </h3>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                                <div class="card-body">
+                                    <h4 class="card-title text-xl">Unicorn Badminton Club Website</h4>
+                                    <p class="opacity-70">A purely front-end website for Unicorn Badminton Club, written
+                                        in HTML, CSS, JavaScript and using Tailwind. This site is fully responsive and,
+                                        meets established accessibility guidelines (WCAG).
+                                    </p>
+                                    <div class="card-actions justify-end mt-4 flex gap-4">
+                                        <a href="https://programatif.github.io/web-assignment-unicorn-badminton-club/index.html"
+                                            target="_blank" class="btn btn-accent btn-sm">View Live Website</a>
+                                        <a href="https://github.com/programatif/web-assignment-unicorn-badminton-club"
+                                            target="_blank" class="btn btn-primary btn-sm">View Repository</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cyber -->
+            <section id="mod-scdv43" class="module-page animate-me-nd">
+                <div class="content-container">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV43 | Cyber Security Fundamentals</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="grid md:grid-cols-3 gap-12 mb-16">
+                    <div class="md:col-span-1">
+                        <h3 class="text-2xl font-bold flex items-center gap-2">
+                            Reflection
+                        </h3>
+                    </div>
+                    <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                        <p>This module covered the basics of cyber security, from common threat actors and attack
+                            vectors to known
+                            vulnerabilities and how to mitigate against them.
+                            <br><br>
+                            While this module started with some theory-based lectures, it has mostly been hands-on
+                            learning by using common tools such as HackTheBox, and playing with virtual machines in the
+                            networking lab to gain an understanding of industry tools (such as using the applications
+                            found in Kali Linux).
+                            <br><br>
+                            Because of this, I have gained real practical skills which I probably would not have
+                            focussed on myself, to go with the theoretical knowledge that I came into it with.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                        Work Samples
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                            <div class="card-body">
+                                <h4 class="card-title text-xl">Bright Future Charity</h4>
+                                <p class="opacity-70">A risk assessment and advice for Bright Future Charity based on
+                                    their current infrastructure and networking setup for the potential likelihood of a
+                                    data breach.
+                                </p>
+                                <div class="card-actions justify-end mt-4 flex gap-4">
+                                    <a href="SCDV43_CW2_TIF23000460_Harry_Tiffany.pdf" target="_blank"
+                                        class="btn btn-primary btn-sm">View Document</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Networking -->
+            <section id="mod-scdv44" class="module-page animate-me-nd">
+                <div class="content-container">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV44 | Network Fundamentals and Design</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="grid md:grid-cols-3 gap-12 mb-16">
+                    <div class="md:col-span-1">
+                        <h3 class="text-2xl font-bold flex items-center gap-2">
+                            Reflection
+                        </h3>
+                    </div>
+                    <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                        <p>This module covered the basics of designing a network securely. I learned how to using Cisco
+                            Packet Tracer to create and simulate networks and traffic.
+                            <br><br>
+                            During this course, I gained a few Cisco Networking Academy achievements, such as Network
+                            Basics, Network Access Basics, Network Defense and Getting Started with Cisco Packet Tracer.
+                            <br><br>
+                            I have created a few simulated networks and gained a higher level of understanding within
+                            the lower-levels of networking infrastructure and efficient network topologies.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                        Work Samples
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                            <div class="card-body">
+                                <h4 class="card-title text-xl">Dropship Network Design</h4>
+                                <p class="opacity-70">A written description, and Cisco Packet Tracer diagram of a
+                                    proposed network design for the Dropship company.
+                                </p>
+                                <div class="card-actions justify-end mt-4 flex gap-4">
+                                    <a href="SCDV44_CW1_TIF23000460_Harry_Tiffany.pkt" download
+                                        class="btn btn-accent btn-sm">Download Packet Tracer Diagram</a>
+                                    <a href="SCDV44_CW2_TIF23000460_Harry_Tiffany.pdf" target="_blank"
+                                        class="btn btn-primary btn-sm">View Document</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                            <div class="card-body">
+                                <h4 class="card-title text-xl">Somerset Healthcare and Research Facility Network Design
+                                </h4>
+                                <p class="opacity-70">A written description, and Cisco Packet Tracer diagram of a
+                                    proposed network design for the Somerset Healthcare and Research Facility.
+                                </p>
+                                <div class="card-actions justify-end mt-4 flex gap-4">
+                                    <a href="SCDV44_CW1_TIF23000460_Harry_Tiffany.pkt" download
+                                        class="btn btn-accent btn-sm">Download Packet Tracer Diagram</a>
+                                    <a href="SCDV44_CW1_TIF23000460_Harry_Tiffany.pdf" target="_blank"
+                                        class="btn btn-primary btn-sm">View Document</a>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+
+            <!-- Data Science -->
+            <section id="mod-scdv45" class="module-page animate-me-nd">
+                <div class="content-container">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV45 | Principles of Data Science</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="grid md:grid-cols-3 gap-12 mb-16">
+                    <div class="md:col-span-1">
+                        <h3 class="text-2xl font-bold flex items-center gap-2">
+                            Reflection
+                        </h3>
+                    </div>
+                    <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                        <p>In this module, we covered the basics of data handling, data lifecycles, creating and
+                            structuring a database, data analysis and machine learning.
+                            <br><br>
+                            While I came into this course with a fundamental knowledge of data in general, thanks to my
+                            T-Level qualification and industry experience, I had very limited knowledge with training
+                            and using machine learning (ML) algorithms.
+                            <br><br>
+                            I have greatly enjoyed learning about the different types of algorithms, such as
+                            classification and regression, and using tools such as SciKit-Learn to be able to create my
+                            own models.
+                        </p>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold mb-8 flex items-center gap-2">
+                        Work Samples
+                    </h3>
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="glass-card hover:border-primary transition-all duration-300 rounded-md">
+                            <div class="card-body">
+                                <h4 class="card-title text-xl">Data Management and Machine Learning
+                                </h4>
+                                <p class="opacity-70">A report describing and evaluating the process of creating,
+                                    structuring, cleaning, analysing and training a machine learning model off of a
+                                    dataset. This also includes the Jupyter Notebook file of the annotated and commented
+                                    code.
+                                </p>
+                                <div class="card-actions justify-end mt-4 flex gap-4">
+                                    <a href="SCDV45_CW2_TIF23000460_Harry_Tiffany.ipynb" download
+                                        class="btn btn-accent btn-sm">Download Jupyter Notebook</a>
+                                    <a href="SCDV45_CW2_TIF23000460_Harry_Tiffany.pdf" target="_blank"
+                                        class="btn btn-primary btn-sm">View Document</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Professional Practices -->
+            <section id="mod-scdv46" class="module-page animate-me-nd">
+                <div class="content-container">
+                    <div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 mb-6">
+                        <div>
+                            <span class="badge badge-primary mb-2">Year 1</span>
+                            <h2 class="text-4xl font-bold">SCDV46 | Professional Skills and Industry Practices</h2>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="divider"></div>
+
+                <div class="grid md:grid-cols-3 gap-12 mb-16">
+                    <div class="md:col-span-1">
+                        <h3 class="text-2xl font-bold flex items-center gap-2">
+                            Reflection
+                        </h3>
+                    </div>
+                    <div class="md:col-span-2 text-lg leading-relaxed opacity-80">
+                        <p>In this module, I have learned many skills that are required within academic work such as
+                            report writing, research and document structuring.
+                            <br><br>
+                            Thanks to this, I can now structure work
+                            appropriately and find suitable sources to reference and cite them correctly which has
+                            directly caused me to get much higher grades in written assignments.
+                        </p>
+                    </div>
+                </div>
+                <div>
+
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <div class="fab">
+        <div tabindex="0" role="button" class="btn btn-lg btn-circle btn-primary"><i class="bi bi-sun-fill"></i></div>
+        <div class="fab-close"><span class="btn btn-circle btn-lg btn-error">X</span></div>
+        <div class="tooltip tooltip-left" data-tip="System"><button onclick="setTheme('system')"
+                class="btn btn-lg btn-circle"><i class="bi bi-pc-display"></i></button></div>
+        <div class="tooltip tooltip-left" data-tip="Dark Mode"><button onclick="setTheme('business')"
+                class="btn btn-lg btn-circle"><i class="bi bi-moon"></i></button></div>
+        <div class="tooltip tooltip-left" data-tip="Light Mode"><button onclick="setTheme('corporate')"
+                class="btn btn-lg btn-circle"><i class="bi bi-sun"></i></button></div>
+    </div>
+
+    <script>
+        function showModule(moduleId) {
+
+            document.querySelectorAll('.module-page').forEach(p => p.classList.remove('active'));
+
+            const target = document.getElementById(moduleId);
+            if (target) target.classList.add('active');
+
+            document.querySelectorAll('.module-nav-btn').forEach(btn => {
+                if (btn.getAttribute('data-target') === moduleId) {
+                    btn.classList.add('btn-primary', 'text-primary-content');
+                    btn.classList.remove('btn-outline');
+                } else {
+                    btn.classList.remove('btn-primary', 'text-primary-content');
+                    btn.classList.add('btn-outline');
+                }
+            });
+
+        }
+
+        window.onload = () => showModule('mod-scdv41');
+    </script>
+    <script src="script.js"></script>
+</body>
+
+</html>

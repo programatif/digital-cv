@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&family=Playfair+Display:wght@700&display=swap');
+
+* {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Poppins', serif;
+}
+
+.glass-card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='corporate'] .glass-card {
+    background: rgba(0, 0, 0, 0.03);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.glass-nav {
+    backdrop-filter: blur(12px);
+}
+
+.page-fade,
+.animate-me {
+    opacity: 0;
+    transform: translateY(30px);
+
+    animation: forwards fade_in 0.5s ;
+}
+
+.animate-me-nd {
+    opacity: 0;
+    transform: translateX(20px);
+
+    animation: forwards left_fade 0.5s;
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 10px;
+}
+
+.module-page {
+    display: none;
+}
+
+.module-page.active {
+    display: block;
+}
+
+@keyframes fade_in {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes left_fade {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
